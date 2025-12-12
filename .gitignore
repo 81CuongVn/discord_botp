@@ -1,0 +1,25 @@
+# Virtual environment folders
+env/
+venv/
+.venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+*.env
+
+# Byte-compiled / distribution
+build/
+dist/
+*.egg-info/
+
+# IDE/editor
+.vscode/
+
+# Logs
+logs/
